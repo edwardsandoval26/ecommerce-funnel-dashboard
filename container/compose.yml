@@ -1,0 +1,13 @@
+
+
+services:
+  eda-container:
+    build: .
+    container_name: eda_env
+    env_file:
+      - .env
+    volumes:
+      - ../:/app
+    ports:
+      - "8501:8501"
+    tty: true
