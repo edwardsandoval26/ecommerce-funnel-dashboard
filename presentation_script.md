@@ -60,7 +60,7 @@ There's also an AI-insights button that reads the live dashboard state and reque
 
 > "But look. In the first third, the mobile odds ratio is about **3.98** — mobile is strongly *favored*. In the last third it's **0.247** — mobile is strongly *hurt*. The effect doesn't shrink; it **flips sign** and crosses the no-effect line.
 >
-> That's a textbook **Simpson's reversal**. Pooling averages an early mobile advantage against a late mobile failure, and the two cancel to a deceptive '1.0 — nothing to see here.' What's really happening is the **mobile search path is progressively breaking** between January and April while desktop holds flat. A single linear device term in the pooled model is *structurally incapable* of representing an effect that changes sign — which is exactly why I stratified by time."
+> That's known as **Simpson's reversal**. Pooling averages an early mobile advantage against a late mobile failure, and the two cancel to a deceptive '1.0 — nothing to see here.' What's really happening is the **mobile search path is progressively breaking** between January and April while desktop holds flat. A single linear device term in the pooled model is *structurally incapable* of representing an effect that changes sign — which is exactly why I stratified by time."
 
 *(This is your strongest 'I understand statistics, not just plotting' moment — slow down here.)*
 

@@ -112,9 +112,19 @@ ctx_filters = (
 )
 ctx_parts.append(ctx_filters)
 
+import time
 with col2:
-    st.metric("Drop-off Rate at stage", f"-{dropoff_pct:.2f}%")
-    st.metric("Complete Funnel Conv. Rate at time window", f"{overall_conversion_pct:.2f}%")
+    dropoff_placeholder = st.empty()
+    conv_placeholder = st.empty()
+    
+    # Animate metrics from 0 to the calculated percentage
+    steps = 40
+    for i in range(1, steps + 1):
+        curr_drop = dropoff_pct * (i / steps)
+        curr_conv = overall_conversion_pct * (i / steps)
+        dropoff_placeholder.metric("Drop-off Rate at stage", f"-{curr_drop:.2f}%")
+        conv_placeholder.metric("Complete Funnel Conv. Rate at time window", f"{curr_conv:.2f}%")
+        time.sleep(0.05)
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # 2. BAR PLOTS — Distribution charts
